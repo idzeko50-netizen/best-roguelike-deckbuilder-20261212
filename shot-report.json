@@ -1,0 +1,227 @@
+{
+  "shots": [
+    {
+      "file": "1-cover.jpg",
+      "bytes": 120365,
+      "errors": [],
+      "external": [],
+      "state": {
+        "screen": "battle",
+        "hp": 68,
+        "gold": 121,
+        "floor": 4,
+        "deck": 13,
+        "relics": 0,
+        "visited": 4,
+        "hand": 5,
+        "energy": 3,
+        "foes": [
+          {
+            "name": "Wax Golem",
+            "hp": 35,
+            "intent": "Sets Hard"
+          },
+          {
+            "name": "Bell Wraith",
+            "hp": 44,
+            "intent": "Muffled"
+          }
+        ],
+        "draw": 7,
+        "discard": 1
+      }
+    },
+    {
+      "file": "2-map.jpg",
+      "bytes": 98255,
+      "errors": [],
+      "external": [],
+      "state": {
+        "screen": "map",
+        "hp": 72,
+        "gold": 108,
+        "floor": 2,
+        "deck": 12,
+        "relics": 0,
+        "visited": 2,
+        "hand": 4,
+        "energy": 2,
+        "foes": [
+          {
+            "name": "Wax Golem",
+            "hp": -6,
+            "intent": "Sets Hard"
+          }
+        ],
+        "draw": 6,
+        "discard": 1
+      }
+    },
+    {
+      "file": "3-reward.jpg",
+      "bytes": 80879,
+      "errors": [],
+      "external": [],
+      "state": {
+        "screen": "reward",
+        "hp": 72,
+        "gold": 83,
+        "floor": 1,
+        "deck": 10,
+        "relics": 0,
+        "visited": 1,
+        "hand": 2,
+        "energy": 0,
+        "foes": [
+          {
+            "name": "Wax Golem",
+            "hp": -2,
+            "intent": "Molten Fist"
+          }
+        ],
+        "draw": 2,
+        "discard": 6
+      }
+    },
+    {
+      "file": "4-boss.jpg",
+      "bytes": 113043,
+      "errors": [],
+      "external": [],
+      "state": {
+        "screen": "battle",
+        "hp": 62,
+        "gold": 315,
+        "floor": 12,
+        "deck": 19,
+        "relics": 2,
+        "visited": 12,
+        "hand": 5,
+        "energy": 3,
+        "foes": [
+          {
+            "name": "Keeper of Ashes",
+            "hp": 97,
+            "intent": "Three Tolls"
+          }
+        ],
+        "draw": 14,
+        "discard": 0
+      }
+    }
+  ],
+  "errors": [],
+  "playtest": {
+    "title": {
+      "screen": "title",
+      "hp": 72,
+      "gold": 60,
+      "floor": 0,
+      "deck": 10,
+      "relics": 0,
+      "visited": 0,
+      "hand": null,
+      "energy": null,
+      "foes": null,
+      "draw": null,
+      "discard": null
+    },
+    "afterStart": {
+      "screen": "map",
+      "hp": 72,
+      "gold": 60,
+      "floor": 0,
+      "deck": 10,
+      "relics": 0,
+      "visited": 0,
+      "hand": null,
+      "energy": null,
+      "foes": null,
+      "draw": null,
+      "discard": null
+    },
+    "battle": {
+      "screen": "battle",
+      "hp": 72,
+      "gold": 60,
+      "floor": 1,
+      "deck": 10,
+      "relics": 0,
+      "visited": 1,
+      "hand": 5,
+      "energy": 3,
+      "foes": [
+        {
+          "name": "Wax Golem",
+          "hp": 33,
+          "intent": "Slam"
+        }
+      ],
+      "draw": 5,
+      "discard": 0
+    },
+    "cardsClicked": 11,
+    "afterBattle": {
+      "screen": "reward",
+      "hp": 67,
+      "gold": 84,
+      "floor": 1,
+      "deck": 10,
+      "relics": 0,
+      "visited": 1,
+      "hand": 4,
+      "energy": 2,
+      "foes": [
+        {
+          "name": "Wax Golem",
+          "hp": -4,
+          "intent": "Feeds the Wick"
+        }
+      ],
+      "draw": 5,
+      "discard": 1
+    },
+    "afterReward": {
+      "screen": "map",
+      "hp": 67,
+      "gold": 84,
+      "floor": 1,
+      "deck": 11,
+      "relics": 0,
+      "visited": 1,
+      "hand": 4,
+      "energy": 2,
+      "foes": [
+        {
+          "name": "Wax Golem",
+          "hp": -4,
+          "intent": "Feeds the Wick"
+        }
+      ],
+      "draw": 5,
+      "discard": 1
+    },
+    "progressed": {
+      "screen": "battle",
+      "hp": 67,
+      "gold": 84,
+      "floor": 2,
+      "deck": 11,
+      "relics": 0,
+      "visited": 2,
+      "hand": 5,
+      "energy": 3,
+      "foes": [
+        {
+          "name": "Wax Golem",
+          "hp": 31,
+          "intent": "Molten Fist"
+        }
+      ],
+      "draw": 6,
+      "discard": 0
+    },
+    "errors": [],
+    "external": []
+  }
+}
